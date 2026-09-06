@@ -2,7 +2,9 @@
 
 This repository hosts the personal website and blog of **HeyHex**.
 
-Visit the website: [https://heyhex.github.io](https://heyhex.github.io)
+Primary website: [https://heyhex.cn](https://heyhex.cn)
+
+GitHub Pages mirror: [https://heyhex.github.io](https://heyhex.github.io)
 
 ## About
 
